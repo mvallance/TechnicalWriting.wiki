@@ -3,8 +3,9 @@
 Here is my documentation.
 
 # Table of Contents
-[Table example](##-Table)
-[Image example](##-Image)
+1. [Table example](#Table)
+2. [Image example](#Image)
+3. [Email example](#Email)
 
 
 
